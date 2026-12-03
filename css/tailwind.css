@@ -1,6 +1,2 @@
-@import 'timeline.css';
-
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
+@import 'tailwindcss';
+@import './timeline.css';
